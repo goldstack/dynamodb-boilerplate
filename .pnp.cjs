@@ -346,7 +346,7 @@ const RAW_RUNTIME_STATE =
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/core", "npm:3.981.1"],\
           ["@aws-sdk/lib-dynamodb", "virtual:4e1f3d48c363dfd415bd7dac6f5ddbf266cd959a847b61e42b10fe044b30237bcc02fb4e1ac91914d5995210473f28564a9ca330926dfe6cbd7e1a0a262fc3fa#npm:3.1175.0"],\
-          ["@aws-sdk/util-dynamodb", "virtual:9fa07830f8e9129589f602d01d98c9abd7e42f1a4729b61674d2d1e98f20b6bd025876852174047360792ead622c04e0d835bf1f26966457e9157f9e6662f832#npm:3.996.9"],\
+          ["@aws-sdk/util-dynamodb", "virtual:000a8fa950c9fd2cf41bdb1b8c4b205e1a1efeee24c8d106957c871485742324d4bd6fd584914cf0dd8ccd2db7dacb92fd14a68cd2983f47e01671d0052889f6#npm:3.996.9"],\
           ["@smithy/core", "npm:3.41.0"],\
           ["@smithy/types", "npm:4.20.0"],\
           ["@types/aws-sdk__client-dynamodb", null],\
@@ -459,13 +459,13 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:0b5a3c427ecf400745aa4af5f30eeade396075f013bb01c565020a982802698f67f2bf90f8168eb1e6a379de1ac705160a23e4eba9a72dbe928da059c0670147#npm:3.501.0", {\
-        "packageLocation": "./.yarn/__virtual__/@aws-sdk-util-dynamodb-virtual-9b4fda972c/0/cache/@aws-sdk-util-dynamodb-npm-3.501.0-e7f086dab0-034d4e7d02.zip/node_modules/@aws-sdk/util-dynamodb/",\
+      ["virtual:000a8fa950c9fd2cf41bdb1b8c4b205e1a1efeee24c8d106957c871485742324d4bd6fd584914cf0dd8ccd2db7dacb92fd14a68cd2983f47e01671d0052889f6#npm:3.996.9", {\
+        "packageLocation": "./.yarn/__virtual__/@aws-sdk-util-dynamodb-virtual-f85586fa81/0/cache/@aws-sdk-util-dynamodb-npm-3.996.9-068d8cfe4e-23962e56d7.zip/node_modules/@aws-sdk/util-dynamodb/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
-          ["@aws-sdk/util-dynamodb", "virtual:0b5a3c427ecf400745aa4af5f30eeade396075f013bb01c565020a982802698f67f2bf90f8168eb1e6a379de1ac705160a23e4eba9a72dbe928da059c0670147#npm:3.501.0"],\
+          ["@aws-sdk/util-dynamodb", "virtual:000a8fa950c9fd2cf41bdb1b8c4b205e1a1efeee24c8d106957c871485742324d4bd6fd584914cf0dd8ccd2db7dacb92fd14a68cd2983f47e01671d0052889f6#npm:3.996.9"],\
           ["@types/aws-sdk__client-dynamodb", null],\
-          ["tslib", "npm:2.6.2"]\
+          ["tslib", "npm:2.7.0"]\
         ],\
         "packagePeers": [\
           "@aws-sdk/client-dynamodb",\
@@ -473,13 +473,13 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:9fa07830f8e9129589f602d01d98c9abd7e42f1a4729b61674d2d1e98f20b6bd025876852174047360792ead622c04e0d835bf1f26966457e9157f9e6662f832#npm:3.996.9", {\
-        "packageLocation": "./.yarn/__virtual__/@aws-sdk-util-dynamodb-virtual-dc104af0c7/0/cache/@aws-sdk-util-dynamodb-npm-3.996.9-068d8cfe4e-23962e56d7.zip/node_modules/@aws-sdk/util-dynamodb/",\
+      ["virtual:0b5a3c427ecf400745aa4af5f30eeade396075f013bb01c565020a982802698f67f2bf90f8168eb1e6a379de1ac705160a23e4eba9a72dbe928da059c0670147#npm:3.501.0", {\
+        "packageLocation": "./.yarn/__virtual__/@aws-sdk-util-dynamodb-virtual-9b4fda972c/0/cache/@aws-sdk-util-dynamodb-npm-3.501.0-e7f086dab0-034d4e7d02.zip/node_modules/@aws-sdk/util-dynamodb/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
-          ["@aws-sdk/util-dynamodb", "virtual:9fa07830f8e9129589f602d01d98c9abd7e42f1a4729b61674d2d1e98f20b6bd025876852174047360792ead622c04e0d835bf1f26966457e9157f9e6662f832#npm:3.996.9"],\
+          ["@aws-sdk/util-dynamodb", "virtual:0b5a3c427ecf400745aa4af5f30eeade396075f013bb01c565020a982802698f67f2bf90f8168eb1e6a379de1ac705160a23e4eba9a72dbe928da059c0670147#npm:3.501.0"],\
           ["@types/aws-sdk__client-dynamodb", null],\
-          ["tslib", "npm:2.7.0"]\
+          ["tslib", "npm:2.6.2"]\
         ],\
         "packagePeers": [\
           "@aws-sdk/client-dynamodb",\
@@ -1706,22 +1706,22 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-dynamodb", [\
-      ["npm:0.4.41", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-dynamodb-npm-0.4.41-9fa07830f8-387be197e1.zip/node_modules/@goldstack/template-dynamodb/",\
+      ["npm:0.4.42", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-dynamodb-npm-0.4.42-000a8fa950-d16cacacce.zip/node_modules/@goldstack/template-dynamodb/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/credential-providers", "npm:3.1175.0"],\
           ["@aws-sdk/types", "npm:3.975.1"],\
-          ["@aws-sdk/util-dynamodb", "virtual:9fa07830f8e9129589f602d01d98c9abd7e42f1a4729b61674d2d1e98f20b6bd025876852174047360792ead622c04e0d835bf1f26966457e9157f9e6662f832#npm:3.996.9"],\
+          ["@aws-sdk/util-dynamodb", "virtual:000a8fa950c9fd2cf41bdb1b8c4b205e1a1efeee24c8d106957c871485742324d4bd6fd584914cf0dd8ccd2db7dacb92fd14a68cd2983f47e01671d0052889f6#npm:3.996.9"],\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-dynamodb", "npm:0.4.41"],\
+          ["@goldstack/template-dynamodb", "npm:0.4.42"],\
           ["@goldstack/utils-esbuild", "npm:0.5.34"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-package-config-embedded", "npm:0.5.57"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["dynamo-db-local", "npm:8.0.0"],\
           ["tcp-port-used", "npm:1.0.2"],\
           ["umzug", "npm:3.8.2"],\
@@ -1731,19 +1731,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-dynamodb-cli", [\
-      ["npm:0.6.115", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-dynamodb-cli-npm-0.6.115-d9cd59730d-4108169cc1.zip/node_modules/@goldstack/template-dynamodb-cli/",\
+      ["npm:0.6.116", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-dynamodb-cli-npm-0.6.116-1f6c2029ef-882d566655.zip/node_modules/@goldstack/template-dynamodb-cli/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
-          ["@goldstack/template-dynamodb", "npm:0.4.41"],\
-          ["@goldstack/template-dynamodb-cli", "npm:0.6.115"],\
+          ["@goldstack/template-dynamodb", "npm:0.4.42"],\
+          ["@goldstack/template-dynamodb-cli", "npm:0.6.116"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-package-config", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
           ["source-map-support", "npm:0.5.21"],\
           ["umzug", "npm:3.8.2"],\
           ["yargs", "npm:17.7.2"]\
@@ -1861,8 +1861,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform", [\
-      ["npm:0.4.106", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.106-c0abc6436a-4c78bd8a6a.zip/node_modules/@goldstack/utils-terraform/",\
+      ["npm:0.4.107", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.107-fc7084fc4d-9cccd4227a.zip/node_modules/@goldstack/utils-terraform/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
@@ -1871,7 +1871,7 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["dotenv", "npm:17.3.1"],\
           ["json-stable-stringify", "npm:1.0.1"],\
           ["yargs", "npm:17.7.2"]\
@@ -1880,8 +1880,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform-aws", [\
-      ["npm:0.4.111", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.111-4591dae989-3b169879d5.zip/node_modules/@goldstack/utils-terraform-aws/",\
+      ["npm:0.4.112", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.112-2d33ee5728-09c251f2dc.zip/node_modules/@goldstack/utils-terraform-aws/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
@@ -1892,8 +1892,8 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"]\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -4894,8 +4894,8 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/lib-dynamodb", "virtual:4e1f3d48c363dfd415bd7dac6f5ddbf266cd959a847b61e42b10fe044b30237bcc02fb4e1ac91914d5995210473f28564a9ca330926dfe6cbd7e1a0a262fc3fa#npm:3.1175.0"],\
-          ["@goldstack/template-dynamodb", "npm:0.4.41"],\
-          ["@goldstack/template-dynamodb-cli", "npm:0.6.115"],\
+          ["@goldstack/template-dynamodb", "npm:0.4.42"],\
+          ["@goldstack/template-dynamodb-cli", "npm:0.6.116"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@swc/core", "virtual:4e1f3d48c363dfd415bd7dac6f5ddbf266cd959a847b61e42b10fe044b30237bcc02fb4e1ac91914d5995210473f28564a9ca330926dfe6cbd7e1a0a262fc3fa#npm:1.16.30"],\
           ["@swc/jest", "virtual:4e1f3d48c363dfd415bd7dac6f5ddbf266cd959a847b61e42b10fe044b30237bcc02fb4e1ac91914d5995210473f28564a9ca330926dfe6cbd7e1a0a262fc3fa#npm:0.2.39"],\

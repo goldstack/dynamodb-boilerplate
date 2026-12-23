@@ -1163,32 +1163,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-dynamodb-cli@npm:0.6.115":
-  version: 0.6.115
-  resolution: "@goldstack/template-dynamodb-cli@npm:0.6.115"
+"@goldstack/template-dynamodb-cli@npm:0.6.116":
+  version: 0.6.116
+  resolution: "@goldstack/template-dynamodb-cli@npm:0.6.116"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
-    "@goldstack/template-dynamodb": "npm:0.4.41"
+    "@goldstack/template-dynamodb": "npm:0.4.42"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     source-map-support: "npm:^0.5.21"
     umzug: "npm:^3.8.2"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-dynamodb: ./bin/template
-  checksum: 10/4108169cc1997dd97cb178801e6696768e752924836b7a25396ec88991524ad8990f4a76982dd89a872c4883f411f0dbf8c827b4d7f379cb401ef2180c04bf8e
+  checksum: 10/882d5666551c6dbf9efcc12344b0b775d230d93eb0b48a895d9ee2311129d00bac283687b613ad11585c6a63ff17742bfbed814a08319124e8c0329de4f30328
   languageName: node
   linkType: hard
 
-"@goldstack/template-dynamodb@npm:0.4.41":
-  version: 0.4.41
-  resolution: "@goldstack/template-dynamodb@npm:0.4.41"
+"@goldstack/template-dynamodb@npm:0.4.42":
+  version: 0.4.42
+  resolution: "@goldstack/template-dynamodb@npm:0.4.42"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/credential-providers": "npm:^3.1175.0"
@@ -1201,12 +1201,12 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     dynamo-db-local: "npm:8.0.0"
     tcp-port-used: "npm:^1.0.2"
     umzug: "npm:^3.8.2"
     wait-port: "npm:^1.1.0"
-  checksum: 10/387be197e164b734fe5cd2b4152a00f5f3732a764dcaab6b23d6d39b4960b94a33e391c5522f81e0d69b9acc5c87415a4234503cce44facab8d2e4112d6c50a6
+  checksum: 10/d16cacacce1c61ee89d83e1affbb9ea86155a0b771e123ee3476ba6338cf486cb1d03a6be7823cfe12dca0a878414a80bc7d7afea9ad32412d03e4275e281a72
   languageName: node
   linkType: hard
 
@@ -1309,9 +1309,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.111":
-  version: 0.4.111
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
+"@goldstack/utils-terraform-aws@npm:0.4.112":
+  version: 0.4.112
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.112"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1322,14 +1322,14 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
+    "@goldstack/utils-terraform": "npm:0.4.107"
+  checksum: 10/09c251f2dc74b9a5b962d4adff3c48910f6463e9a0a9255528cd4a459ef76591c0e88cdedb6538dd109573a48c57c7ddc381ccc2109ed79cb61ae660a19d6dc2
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.106":
-  version: 0.4.106
-  resolution: "@goldstack/utils-terraform@npm:0.4.106"
+"@goldstack/utils-terraform@npm:0.4.107":
+  version: 0.4.107
+  resolution: "@goldstack/utils-terraform@npm:0.4.107"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1341,7 +1341,7 @@ __metadata:
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
+  checksum: 10/9cccd4227a2956156e1a43a055aa3b2fe11b8d5c4b8d9ea1e03db7c0e00cf9d006574cdb16775d03274b5bde963b160382e65c26cc6ae24d4733aec4ee0460c8
   languageName: node
   linkType: hard
 
@@ -3923,8 +3923,8 @@ __metadata:
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/lib-dynamodb": "npm:^3.1175.0"
-    "@goldstack/template-dynamodb": "npm:0.4.41"
-    "@goldstack/template-dynamodb-cli": "npm:0.6.115"
+    "@goldstack/template-dynamodb": "npm:0.4.42"
+    "@goldstack/template-dynamodb-cli": "npm:0.6.116"
     "@goldstack/utils-log": "npm:0.3.44"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
