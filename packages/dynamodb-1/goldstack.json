@@ -10,9 +10,9 @@
       "awsUser": "goldstack-dev",
       "awsRegion": "us-west-2",
       "configuration": {
-        "tableName": "goldstack-ci-test-dynamodb-1798810760128"
+        "tableName": "goldstack-ci-test-dynamodb-1798888752465"
       },
-      "tfStateKey": "dynamodb-1-prod-01dd35c78bf7841f4854.tfstate"
+      "tfStateKey": "dynamodb-1-prod-fb7dd8bd54b46d8a92c4.tfstate"
     }
   ]
 }
